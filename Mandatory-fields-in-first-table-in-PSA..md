@@ -1,7 +1,3 @@
-Welcome to the PSA-Generator wiki!
-
-**Mandatory fields in first table in PSA.**
-
 **LOAD_DTS**
 
 When the data loaded into the table, use GETDATE() as default.
