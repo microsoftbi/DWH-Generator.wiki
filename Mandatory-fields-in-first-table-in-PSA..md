@@ -2,7 +2,7 @@
 
 When the data loaded into the table, use GETDATE() as default.
 
-**FILE_TRANSFER_DATE**
+**FILE_TRANSFER_DTS**
 
 When the file is generated/imported from source system. Need to be provided in source system.
 
