@@ -1,4 +1,4 @@
-ATTRIBUTE
+**ATTRIBUTE**
 
 ATTRIBUTE table is to store information schema information from source table, including data type, length, which field, and also which database.
 
@@ -10,7 +10,7 @@ DI, descriptive information. Fields to generate hash full and hash diff informat
 
 
 
-ATTRIBUTE_LANDING
+**ATTRIBUTE_LANDING**
 
 This is another table ATTRIBUTE_LANDING. The table is designed for a scenario that, when the ETL tool is impossible to load the data with data type as we expected, we need to do a data type convert.
 
@@ -18,6 +18,6 @@ So the ETL loaded table type will be defined here.
 
 
 
-V_ATTRIBUTE
+**V_ATTRIBUTE**
 
 Then with another view, V_ATTRIBUTE, this will make ATTRIBUTE left join ATTRIBUTE_LANDING, to help the generator to know if the fields needed to be converted.
