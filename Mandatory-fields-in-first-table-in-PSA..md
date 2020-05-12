@@ -15,3 +15,7 @@ For flat files, file name need to be provided.
 If not, just put table name as default value.
 
 [Wade note], in future version, this should be empty for database direct connect.
+
+**REC_SRC**
+
+Record source, to store information about the data is from which data source.
